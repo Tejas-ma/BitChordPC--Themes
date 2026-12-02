@@ -1,0 +1,36 @@
+{
+  "id": "pulse-obsidian-live",
+  "name": "Pulse Obsidian Live",
+  "author": "Tejas-ma",
+  "version": "1.0.0",
+  "description": "Deep obsidian canvas with playback-reactive accent glow and crisp typography.",
+  "isDark": true,
+  "tags": ["Live", "Reactive", "Obsidian", "Dark"],
+  "palette": {
+    "background": "#090A0F",
+    "surface": "#11131C",
+    "surfaceVariant": "#181B28",
+    "sidebarBackground": "#0C0E15",
+    "playerBarBackground": "#0E1018",
+    "primaryAccent": "#F472B6",
+    "secondaryAccent": "#C084FC",
+    "onBackground": "#F8FAFC",
+    "onSurface": "#E2E8F0",
+    "onSurfaceMuted": "#94A3B8",
+    "hairlineBorder": "#23283B",
+    "glassTint": "#151824",
+    "glassAlpha": 0.78
+  },
+  "geometry": {
+    "cornerRadiusDp": 14,
+    "fontFamily": "ROUNDED",
+    "compactDensity": false
+  },
+  "live": {
+    "enabled": true,
+    "mode": "ALBUM_REACTIVE_GLOW",
+    "colors": ["#F472B6", "#C084FC", "#60A5FA"],
+    "speed": 1.15,
+    "reactToPlayback": true
+  }
+}
