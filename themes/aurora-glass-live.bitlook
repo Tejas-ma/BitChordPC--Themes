@@ -1,0 +1,36 @@
+{
+  "id": "aurora-glass-live",
+  "name": "Aurora Glass Live",
+  "author": "Tejas-ma",
+  "version": "1.0.0",
+  "description": "Drifting aurora gradients with frosted glass surfaces and smooth rounded corners.",
+  "isDark": true,
+  "tags": ["Live", "Aurora", "Glass", "Dark"],
+  "palette": {
+    "background": "#0D1117",
+    "surface": "#141B24",
+    "surfaceVariant": "#1C2633",
+    "sidebarBackground": "#10161F",
+    "playerBarBackground": "#121923",
+    "primaryAccent": "#6EE7B7",
+    "secondaryAccent": "#818CF8",
+    "onBackground": "#F3F6FA",
+    "onSurface": "#ECEFF4",
+    "onSurfaceMuted": "#9BA7B8",
+    "hairlineBorder": "#2A3646",
+    "glassTint": "#182230",
+    "glassAlpha": 0.72
+  },
+  "geometry": {
+    "cornerRadiusDp": 16,
+    "fontFamily": "DEFAULT",
+    "compactDensity": false
+  },
+  "live": {
+    "enabled": true,
+    "mode": "AURORA_MESH",
+    "colors": ["#6EE7B7", "#38BDF8", "#818CF8"],
+    "speed": 1.0,
+    "reactToPlayback": true
+  }
+}
