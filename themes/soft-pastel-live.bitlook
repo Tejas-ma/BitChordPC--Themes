@@ -1,0 +1,36 @@
+{
+  "id": "soft-pastel-live",
+  "name": "Soft Pastel Live",
+  "author": "Tejas-ma",
+  "version": "1.0.0",
+  "description": "Airy blush-lavender tint with extra-round corners, rounded type, and gentle drift.",
+  "isDark": false,
+  "tags": ["Light", "Live", "Pastel", "Rounded"],
+  "palette": {
+    "background": "#FAF5F8",
+    "surface": "#F3EBF0",
+    "surfaceVariant": "#E9DCE4",
+    "sidebarBackground": "#F5EDF2",
+    "playerBarBackground": "#F1E7ED",
+    "primaryAccent": "#DB2777",
+    "secondaryAccent": "#8B5CF6",
+    "onBackground": "#1F1622",
+    "onSurface": "#2E2133",
+    "onSurfaceMuted": "#7A687E",
+    "hairlineBorder": "#E3D3DD",
+    "glassTint": "#F8F0F5",
+    "glassAlpha": 0.78
+  },
+  "geometry": {
+    "cornerRadiusDp": 22,
+    "fontFamily": "ROUNDED",
+    "compactDensity": false
+  },
+  "live": {
+    "enabled": true,
+    "mode": "AURORA_MESH",
+    "colors": ["#F9A8D4", "#DDD6FE", "#BAE6FD"],
+    "speed": 0.75,
+    "reactToPlayback": true
+  }
+}
