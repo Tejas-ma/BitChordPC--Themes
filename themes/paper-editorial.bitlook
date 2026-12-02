@@ -1,0 +1,36 @@
+{
+  "id": "paper-editorial",
+  "name": "Paper",
+  "author": "Tejas-ma",
+  "version": "1.0.0",
+  "description": "Warm editorial paper canvas with deep ink typography and serif headings.",
+  "isDark": false,
+  "tags": ["Light", "Paper", "Serif", "Warm"],
+  "palette": {
+    "background": "#F6F3EC",
+    "surface": "#EFECE3",
+    "surfaceVariant": "#E5E1D5",
+    "sidebarBackground": "#ECE8DE",
+    "playerBarBackground": "#EAE6DB",
+    "primaryAccent": "#1F2937",
+    "secondaryAccent": "#7C5E3C",
+    "onBackground": "#18181B",
+    "onSurface": "#27272A",
+    "onSurfaceMuted": "#6B6860",
+    "hairlineBorder": "#D8D3C5",
+    "glassTint": "#F4F1EA",
+    "glassAlpha": 0.82
+  },
+  "geometry": {
+    "cornerRadiusDp": 12,
+    "fontFamily": "SERIF",
+    "compactDensity": false
+  },
+  "live": {
+    "enabled": false,
+    "mode": "NONE",
+    "colors": [],
+    "speed": 1.0,
+    "reactToPlayback": false
+  }
+}
