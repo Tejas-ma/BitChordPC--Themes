@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "repo": "Tejas-ma/BitChordPC--Themes",
+  "updatedAt": "2026-12-02",
+  "themes": [
+    {
+      "id": "aurora-glass-live",
+      "name": "Aurora Glass Live",
+      "author": "Tejas-ma",
+      "version": "1.0.0",
+      "description": "Drifting aurora gradients with frosted glass surfaces and smooth rounded corners.",
+      "isDark": true,
+      "isLive": true,
+      "tags": ["Live", "Aurora", "Glass", "Dark"],
+      "file": "themes/aurora-glass-live.bitlook"
+    },
+    {
+      "id": "pulse-obsidian-live",
+      "name": "Pulse Obsidian Live",
+      "author": "Tejas-ma",
+      "version": "1.0.0",
+      "description": "Deep obsidian canvas with playback-reactive accent glow and crisp typography.",
+      "isDark": true,
+      "isLive": true,
+      "tags": ["Live", "Reactive", "Obsidian", "Dark"],
+      "file": "themes/pulse-obsidian-live.bitlook"
+    },
+    {
+      "id": "midnight-oled",
+      "name": "Midnight OLED",
+      "author": "Tejas-ma",
+      "version": "1.0.0",
+      "description": "True pitch-black OLED canvas with high-contrast slate chrome and cool cyan accents.",
+      "isDark": true,
+      "isLive": false,
+      "tags": ["OLED", "Pitch Black", "Minimal"],
+      "file": "themes/midnight-oled.bitlook"
+    }
+  ]
+}
