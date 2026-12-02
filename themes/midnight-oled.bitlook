@@ -1,0 +1,36 @@
+{
+  "id": "midnight-oled",
+  "name": "Midnight OLED",
+  "author": "Tejas-ma",
+  "version": "1.0.0",
+  "description": "True pitch-black OLED canvas with high-contrast slate chrome and cool cyan accents.",
+  "isDark": true,
+  "tags": ["OLED", "Pitch Black", "Minimal"],
+  "palette": {
+    "background": "#000000",
+    "surface": "#0A0A0A",
+    "surfaceVariant": "#141414",
+    "sidebarBackground": "#050505",
+    "playerBarBackground": "#070707",
+    "primaryAccent": "#22D3EE",
+    "secondaryAccent": "#38BDF8",
+    "onBackground": "#FFFFFF",
+    "onSurface": "#F5F5F5",
+    "onSurfaceMuted": "#8E8E93",
+    "hairlineBorder": "#1F1F23",
+    "glassTint": "#0C0C0E",
+    "glassAlpha": 0.85
+  },
+  "geometry": {
+    "cornerRadiusDp": 16,
+    "fontFamily": "DEFAULT",
+    "compactDensity": false
+  },
+  "live": {
+    "enabled": false,
+    "mode": "NONE",
+    "colors": [],
+    "speed": 1.0,
+    "reactToPlayback": false
+  }
+}
