@@ -35,6 +35,16 @@
       "isLive": false,
       "tags": ["OLED", "Pitch Black", "Minimal"],
       "file": "themes/midnight-oled.bitlook"
-    }
+    },
+    {
+  "id": "paper-editorial",
+  "name": "Paper",
+  "author": "Tejas-ma",
+  "version": "1.0.0",
+  "description": "Warm editorial paper canvas with deep ink typography and serif headings.",
+  "isDark": false,
+  "tags": ["Light", "Paper", "Serif", "Warm"],
+  "file": "themes/paper-editorial.bitlook"
+    },
   ]
 }
