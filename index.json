@@ -43,8 +43,20 @@
   "version": "1.0.0",
   "description": "Warm editorial paper canvas with deep ink typography and serif headings.",
   "isDark": false,
+  "isLive": false,
   "tags": ["Light", "Paper", "Serif", "Warm"],
   "file": "themes/paper-editorial.bitlook"
     },
+    {
+  "id": "soft-pastel-live",
+  "name": "Soft Pastel Live",
+  "author": "Tejas-ma",
+  "version": "1.0.0",
+  "description": "Airy blush-lavender tint with extra-round corners, rounded type, and gentle drift.",
+  "isDark": false,
+  "isLive": false,
+  "tags": ["Light", "Live", "Pastel", "Rounded"]
+  "file":"themes/soft-pastel.bitlook"
+    } 
   ]
 }
